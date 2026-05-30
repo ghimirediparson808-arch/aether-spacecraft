@@ -1,0 +1,6 @@
+{
+  "name": "Aether Spacecraft",
+  "description": "A minimalist, high-contrast, typographically-driven hero section for a next-generation spacecraft launcher website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
